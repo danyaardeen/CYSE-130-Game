@@ -1,5 +1,6 @@
 # CYSE-130-Game
 # CYSE 130 – Text-Based Adventure Game
+# Danya Alattar, Abdullah J A A Alharbi, Jana M A A Aljeraisy, Yousef J Y J Altouwaitan, Abdulwahab A A R Hasan, Hussain H A A Makhseed, Nhan Vo
 
 ## Project Overview
 
